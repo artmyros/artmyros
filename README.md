@@ -7,3 +7,4 @@
   <img src="https://img.shields.io/badge/Vim-%2311AB00.svg?style=for-the-badge&logo=vim&logoColor=white">
   <img src="https://img.shields.io/badge/NeoVim-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=white">
 </p>
+B.Sc. Computer Engineering Student @ TU Berlin | Embedded Systems & Software
