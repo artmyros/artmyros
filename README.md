@@ -1,5 +1,5 @@
 <p align="center">
-  B.Sc. Computer Engineering Student @ TU Berlin | Embedded Systems & Software
+  **B.Sc. Computer Engineering Student @ TU Berlin | Embedded Systems & Software**
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/ESP32-e7352c.svg?style=for-the-badge&logo=espressif&logoColor=white">
