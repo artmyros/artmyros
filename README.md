@@ -11,5 +11,5 @@
   <img src="https://img.shields.io/badge/NeoVim-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=white">
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/MIPS%20Assembly-2563EB?style=for-the-badge&logo=espressif&logoColor=white">
+  <img src="https://img.shields.io/badge/MIPS%20Assembly-2563EB?style=for-the-badge&logoColor=white">
 </p>
