@@ -1,4 +1,7 @@
 <p align="center">
+  B.Sc. Computer Engineering Student @ TU Berlin | Embedded Systems & Software
+</p>
+<p align="center">
   <img src="https://img.shields.io/badge/ESP32-e7352c.svg?style=for-the-badge&logo=espressif&logoColor=white">
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white">
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white">
@@ -7,4 +10,3 @@
   <img src="https://img.shields.io/badge/Vim-%2311AB00.svg?style=for-the-badge&logo=vim&logoColor=white">
   <img src="https://img.shields.io/badge/NeoVim-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=white">
 </p>
-B.Sc. Computer Engineering Student @ TU Berlin | Embedded Systems & Software
