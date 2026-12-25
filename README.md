@@ -12,3 +12,6 @@
    <img src="https://img.shields.io/badge/NeoVim-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=white">
    <img src="https://img.shields.io/badge/MIPS%20Assembly-2563EB?style=for-the-badge&logoColor=white">
 </p>
+<p align="center">
+   [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=anuraghazra)](https://github.com/stats-organization/github-stats-extended)
+</p>
