@@ -11,5 +11,5 @@
    <img src="https://img.shields.io/badge/MIPS%20Assembly-2563EB?style=for-the-badge&logoColor=white">
 </p>
 
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=artmyros)](https://github.com/stats-organization/github-stats-extended)
-[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=artmyros&layout=compact&langs_count=8)](https://github.com/stats-organization/github-stats-extended)
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=artmyros&card_width=495)](https://github.com/stats-organization/github-stats-extended)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=artmyros&layout=compact&card_width=495)](https://github.com/stats-organization/github-stats-extended)
