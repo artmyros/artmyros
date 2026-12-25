@@ -12,4 +12,4 @@
 </p>
 
 [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=artmyros)](https://github.com/stats-organization/github-stats-extended)
-[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=artmyros&layout=compact)](https://github.com/stats-organization/github-stats-extended)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=artmyros&layout=compact&langs_count=8)](https://github.com/stats-organization/github-stats-extended)
